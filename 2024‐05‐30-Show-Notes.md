@@ -1,1 +1,1 @@
-Show Notes
+Replay link: https://x.com/i/spaces/1YpKkwzonkXKj
