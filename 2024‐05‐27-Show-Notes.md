@@ -4,13 +4,13 @@
 
 **Hosts:** 
 * The primary hosts of the space are Biju and an unidentified speaker.
-* Tom LaRocque also acts as a co-host, guiding the conversation and inviting speakers.
+* Tom Laroc also acts as a co-host, guiding the conversation and inviting speakers.
 
 **Interviewee:**
 * **Avocado Poppy**, creator of the AI-generated song "BBL Drizzy".
 
 **Timeline of Speakers:**
-1. **Initial Discussion on Technical Issues and AI News (Start - Approx. 40 mins):** Biju, Tom LaRocque, Travis, Justin, Mad Butter, X.
+1. **Initial Discussion on Technical Issues and AI News (Start - Approx. 40 mins):** Biju, Tom Laroc, Travis, Justin, Mad Butter, X.
 2. **Conversation with Avocado Poppy (Approx. 40 mins - End):** Avocado Poppy joins the discussion, leading to an extended conversation about "BBL Drizzy", AI music, and his creative process. Other speakers contribute questions and insights throughout this segment. 
 
 **AI Art Topics, Tools, and Processes:**
