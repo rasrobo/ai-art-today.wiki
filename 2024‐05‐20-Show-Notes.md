@@ -15,7 +15,7 @@
 * **Hobby & Credits Discussion (Timestamp needed):** The group discusses the practice of AI art platforms resetting user credits. They praise Harvey (from Hobby) for his generosity and community support, while also critiquing other platforms like DID and Stable Audio for their credit reset policies. 
 * **Style Transfer Discussion (Timestamp needed):** Style transfer becomes the focal point, with the group debating the merits of various tools, including Magnifique and Deep Dream Gen. 
 * **Korea.ai and Open Source (Timestamp needed):** The conversation transitions to Korea.ai, an open-source video enhancement tool. Tom highlights the value of Korea's user-friendly interface and accessibility, particularly its free beta version.
-* **Loop Art Critique with Ariel (Timestamp needed):**  Ariel joins the space to discuss "Loop Art Critique," an ongoing collaborative art project.  Key takeaways: 
+* **[Loop Art Critique with Ariel](https://x.com/LoopArtCritique) (Timestamp needed):**  Ariel joins the space to discuss "Loop Art Critique," an ongoing collaborative art project.  Key takeaways: 
     * Two weeks left in the current session. 
     * Public exhibition at the end of each session.
     * Open call for future sessions, including one with a juror from Gagosian.
