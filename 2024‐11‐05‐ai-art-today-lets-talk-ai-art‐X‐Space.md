@@ -1,4 +1,4 @@
-# AI Art Today X Space Briefing - November 7, 2024
+# AI Art Today X Space Briefing - November 5, 2024
 
 ## Replay
 Listen to the full discussion here: [AI Art Today X Space](https://x.com/i/spaces/1jMKgBPXloAxL)
