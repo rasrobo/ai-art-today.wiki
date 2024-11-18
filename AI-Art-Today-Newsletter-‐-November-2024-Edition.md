@@ -1,9 +1,12 @@
 # AI Art Today Newsletter - November 2024 Edition
 
 ## Exclusive Interview: Frisky Foxtrot's Musical AI Revolution
+# AI Art Today Newsletter - November 2024 Edition
+
+## Exclusive Interview: Frisky Foxtrot's Musical AI Revolution
 
 ### Replay
-Listen to the full interview here: [AI Art Today X Space](https://x.com/i/spaces/1lDGLlAWenZGm)
+Listen to the full interview here: [AI Art Today X Space](https://x.com/i/spaces/1mrxmMRAjgDxy)
 
 ### Frisky Foxtrot's "Marshall Prowess" Album Debut
 
