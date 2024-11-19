@@ -8,7 +8,7 @@
 ### Replay
 Listen to the full interview here: [AI Art Today X Space](https://x.com/i/spaces/1mrxmMRAjgDxy)
 
-### Frisky Foxtrot's "Marshall Prowess" Album Debut
+### Frisky Foxtrot's "Martial Prowess" Album Debut
 
 **Album Details:**
 - **Release Date:** November 22, 2024
@@ -33,7 +33,7 @@ Listen to the full interview here: [AI Art Today X Space](https://x.com/i/spaces
 ### Community Opportunities
 
 **Open Call for Creators:**
-- Music video submissions for "Marshall Prowess"
+- Music video submissions for "Martial Prowess"
 - Potential minting opportunities
 - Collaborative visual art project inspired by the album
 
