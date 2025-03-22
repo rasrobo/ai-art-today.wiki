@@ -32,9 +32,3 @@ This summary covers key points from an interview with Prady Modukuru, CEO of Syn
 - On the future of video editing with AI: "Imagine you have a video and uh you know you edit a few words in a transcript and it doesn't matter who said it in any in in any movie. You can just seamlessly change what that person has said and replace the dialogue and you can also replace how they did it."
 
 For the full interview, visit: https://x.com/i/spaces/1mnxegZVlkRGX
-
-Citations:
-[1] https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/656375/5a02787b-42e7-44da-b571-a1ceeca1cbe0/paste.txt
-
----
-Answer from Perplexity: [pplx.ai/share](https://www.perplexity.ai/search/pplx.ai/share)
