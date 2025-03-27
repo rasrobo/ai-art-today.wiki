@@ -192,11 +192,3 @@ Smaller AI companies are adopting several strategic approaches to compete with m
 - Strategic Innovation: The transcript suggests that smaller players "need to innovate to survive," indicating that necessity is driving creative approaches to standing out in a competitive landscape dominated by resource-rich companies.
 
 This approach of finding specific areas for differentiation rather than competing directly on model quality represents a pragmatic strategy for smaller companies in an increasingly competitive AI landscape.
-
-Citations:
-[1] https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/656375/674ae3bb-3ba1-4fd7-8b99-baec5a6c8d5e/paste.txt
-[2] https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/656375/3ebee65e-aaf4-4622-b392-9f52f02dd1e7/20250326_Ai_Art_Today_AI_ARTTECHALPHA_LFG.srt.txt
-[3] https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/656375/77dbf248-676d-431d-98a7-8246385e149f/paste-3.txt
-
----
-Answer from Perplexity: [pplx.ai/share](https://www.perplexity.ai/search/pplx.ai/share)
